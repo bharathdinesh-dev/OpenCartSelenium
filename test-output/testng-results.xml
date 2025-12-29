@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="5" passed="3" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-24T19:08:29 IST" name="Suite" finished-at="2025-12-24T19:08:45 IST" duration-ms="16371">
+    <groups>
+      <group name="sanity">
+        <method signature="TC_sanity_001.accountReg(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_sanity_001@7ee8290b]" name="accountReg" class="testCases.TC_sanity_001"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2025-12-24T19:08:29 IST" name="Test" finished-at="2025-12-24T19:08:45 IST" duration-ms="16371">
+      <class name="testCases.TC_sanity_001">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_sanity_001@7ee8290b]" started-at="2025-12-24T19:08:29 IST" name="setup" finished-at="2025-12-24T19:08:33 IST" duration-ms="3861" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="accountReg(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_sanity_001@7ee8290b]" started-at="2025-12-24T19:08:37 IST" name="accountReg" data-provider="RegisterData" finished-at="2025-12-24T19:08:39 IST" duration-ms="2768" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Dinesh]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Bharath]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[dinesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[9876543210]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Din@123$#]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Din@123$#]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[YES]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- accountReg -->
+        <test-method signature="accountReg(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_sanity_001@7ee8290b]" started-at="2025-12-24T19:08:39 IST" name="accountReg" data-provider="RegisterData" finished-at="2025-12-24T19:08:41 IST" duration-ms="1969" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Soul]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Hacker]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[sould@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[7984561230]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Soul@123$#]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Soul@123$#]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[NO]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- accountReg -->
+        <test-method signature="accountReg(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_sanity_001@7ee8290b]" started-at="2025-12-24T19:08:41 IST" name="accountReg" data-provider="RegisterData" finished-at="2025-12-24T19:08:43 IST" duration-ms="1634" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Crime]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[God]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[crime@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[7418529630]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Crime@123$#]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Crime@123$#]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[YES]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- accountReg -->
+        <test-method signature="accountReg(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_sanity_001@7ee8290b]" started-at="2025-12-24T19:08:43 IST" name="accountReg" data-provider="RegisterData" finished-at="2025-12-24T19:08:44 IST" duration-ms="1056" status="FAIL">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value is-null="true"/>
+            </param>
+            <param index="3">
+              <value is-null="true"/>
+            </param>
+            <param index="4">
+              <value is-null="true"/>
+            </param>
+            <param index="5">
+              <value is-null="true"/>
+            </param>
+            <param index="6">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <exception class="java.lang.IllegalArgumentException">
+            <message>
+              <![CDATA[Keys to send should be a not null CharSequence]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy32.sendKeys(Unknown Source)
+at pageObjects.RegistrationPage.enterFirstName(RegistrationPage.java:29)
+at testCases.TC_sanity_001.accountReg(TC_sanity_001.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.IllegalArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- accountReg -->
+        <test-method is-config="true" signature="exit()[pri:0, instance:testCases.TC_sanity_001@7ee8290b]" started-at="2025-12-24T19:08:44 IST" name="exit" finished-at="2025-12-24T19:08:45 IST" duration-ms="454" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- exit -->
+      </class> <!-- testCases.TC_sanity_001 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
